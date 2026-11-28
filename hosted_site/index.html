@@ -1,0 +1,317 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow">
+<title>ParaDuplexBench User Study</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600;700&display=swap">
+<style>html,body{margin:0;padding:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<style>
+/* Layout: a step-by-step rating study. One page per conversation turn with six model cards; progress bar on top; owner panel on the start screen only. */
+:root{
+  --bg:#f4f6f7; --surface:#ffffff; --sunk:#eaeef0; --ink:#142029; --muted:#566570; --line:#d5dde1;
+  --accent:#0a6a73; --accent-ink:#ffffff; --accent-soft:#dff0f1;
+  --good:#256f45; --warn:#8f5b00; --warn-soft:#f9eed8;
+  --f-body:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --f-mono:"IBM Plex Mono",ui-monospace,SFMono-Regular,Menlo,monospace;
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
+  --bg:#0e1418; --surface:#151e24; --sunk:#1b262d; --ink:#e3ebee; --muted:#93a4ae; --line:#2a3740;
+  --accent:#55c3cc; --accent-ink:#04252a; --accent-soft:#12363c;
+  --good:#71cc98; --warn:#e2b05a; --warn-soft:#33270e; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#0e1418; --surface:#151e24; --sunk:#1b262d; --ink:#e3ebee; --muted:#93a4ae; --line:#2a3740;
+  --accent:#55c3cc; --accent-ink:#04252a; --accent-soft:#12363c;
+  --good:#71cc98; --warn:#e2b05a; --warn-soft:#33270e; color-scheme:dark}
+*{box-sizing:border-box}
+body{background:var(--bg);color:var(--ink);font-family:var(--f-body);font-size:15px;line-height:1.6}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);z-index:10;background:var(--bg)}
+.wrap{max-width:1080px;margin:0 auto;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:20px 80px}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);padding-block:10px 8px;border-bottom:1px solid var(--line);margin-bottom:16px;display:grid;gap:6px}
+.top .row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.top b{font-size:15px}
+.top .st{font-size:12.5px;color:var(--muted)}
+progress{width:100%;height:6px;accent-color:var(--accent)}
+h1{font-size:26px;line-height:1.3;margin:0 0 10px;font-weight:700;text-wrap:balance}
+h2{font-size:18px;margin:18px 0 8px;font-weight:700}
+p{margin:0 0 10px;max-width:76ch}
+.small{font-size:13.5px}.mut{color:var(--muted)}
+.box{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:14px 16px;margin:0 0 14px}
+.box ul{margin:4px 0 10px;padding-left:20px}.box li{margin:4px 0}
+.warnbox{background:var(--warn-soft);border-radius:10px;padding:12px 14px;margin:0 0 14px;font-size:14px}
+.btn{font:inherit;font-size:14px;padding:9px 18px;border-radius:8px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer}
+.btn.pri{background:var(--accent);color:var(--accent-ink);border-color:var(--accent)}
+.btn:disabled{opacity:.45;cursor:not-allowed}
+button:focus-visible,input:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.ctx{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:10px 18px;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:12px}
+@media (max-width:720px){.ctx{grid-template-columns:minmax(0,1fr)}}
+.lab{font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--muted)}
+.ctx p{margin:0}
+.ctx p.emo{font-size:24px;font-weight:700;line-height:1.2;color:var(--accent)}
+.emo-q{font-size:18px;font-weight:700;color:var(--accent)}
+audio{width:100%;height:34px}
+.legend{font-size:12px;color:var(--muted);margin:0 0 8px}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media (max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:12px;display:grid;gap:9px;min-width:0}
+.card.done{border-color:var(--accent)}
+.card h3{margin:0;font-size:14px;display:flex;justify-content:space-between}
+.card h3 span{font-size:12px;color:var(--good);font-weight:600}
+.reply{display:grid;gap:2px}
+.reply .hd{font-size:13px;font-weight:600}
+.reply p{margin:0;font-size:13px}
+.q{display:grid;gap:4px}
+.q .ql{font-size:12.5px;font-weight:600}
+.scale{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:4px}
+.scale.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+.scale button{font:inherit;font-size:12.5px;padding:7px 2px;border-radius:6px;border:1px solid var(--line);background:var(--surface);color:var(--ink);cursor:pointer;line-height:1.2}
+.scale button[aria-pressed="true"]{border-color:var(--accent);outline:2px solid var(--accent);background:var(--accent-soft)}
+.cuerow{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr) 200px;gap:10px;align-items:end;background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:10px 12px;margin-bottom:8px}
+@media (max-width:760px){.cuerow{grid-template-columns:minmax(0,1fr)}}
+.chk{display:flex;gap:8px;align-items:flex-start;font-size:14px}
+.chk input{width:18px;height:18px;accent-color:var(--accent);margin-top:3px}
+.tbl{overflow-x:auto;border:1px solid var(--line);border-radius:8px;background:var(--surface);margin:8px 0}
+table{border-collapse:collapse;width:100%;font-size:13px}
+th,td{text-align:left;padding:6px 10px;border-bottom:1px solid var(--line);white-space:nowrap}
+th{background:var(--sunk);font-size:12px}
+tr:last-child td{border-bottom:0}
+.owner{border:1px dashed var(--accent);border-radius:10px;padding:12px 14px;margin:18px 0 0;background:var(--surface)}
+.loading{padding:30px;text-align:center;color:var(--muted)}
+pre.raw{background:var(--sunk);border-radius:8px;padding:10px;font-family:var(--f-mono);font-size:11.5px;max-height:220px;overflow:auto;white-space:pre-wrap}
+</style>
+
+</head>
+<body>
+<div class="wrap">
+  <div class="top" id="top" hidden>
+    <div class="row"><b id="t-title">ParaDuplexBench User Study</b><span class="st" id="t-save"></span></div>
+    <progress id="t-bar" max="1" value="0"></progress>
+  </div>
+  <div id="app"><p class="loading">Loading</p></div>
+</div>
+
+<script>
+(function(){
+  'use strict';
+  const $ = id => document.getElementById(id);
+  const esc = s => String(s == null ? '' : s).replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;').replace(/'/g,'&#39;');
+  const EMO = {angry:'angry', happy:'happy', sad:'sad'};
+  const OPTS = [['A2','A ≫','A is much better'],['A1','A >','A is slightly better'],['0','=','No difference'],['B1','B >','B is slightly better'],['B2','B ≫','B is much better']];
+  const Q_VOICE = "Voice: Which response's voice fits this user better right now?";
+  const Q_WORDS = "Words: Which response's words fit this user better right now?";
+  const CODE_RE = /^[A-Za-z0-9][A-Za-z0-9_-]{2,39}$/;
+  let S = null, ENDPOINT = '', RID = null, TEST = false;
+  let state = null, step = 0, pageT0 = 0, serverOk = null;
+  const AU = {}, loaded = {};
+
+  // ---------- helpers ----------
+  function hash(str){ let h = 2166136261; for (let i = 0; i < str.length; i++) { h ^= str.charCodeAt(i); h = Math.imul(h, 16777619); } return h >>> 0; }
+  function rng(seed){ let a = seed >>> 0; return () => { a |= 0; a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
+  function shuffle(arr, r){ const a = arr.slice(); for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(r() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; }
+  function randId(n){ const c = 'abcdefghjkmnpqrstuvwxyz23456789'; let s = ''; const b = new Uint32Array(n); crypto.getRandomValues(b); for (const x of b) s += c[x % c.length]; return s; }
+  const sleep = ms => new Promise(r => setTimeout(r, ms));
+  function steps(){ return ['intro', ...state.order.map(i => 'p' + i), 'cue', 'done']; }
+  function lsKey(){ return 'pdb_study_v3_' + RID; }
+  function loadBundle(name){
+    if (loaded[name]) return loaded[name];
+    loaded[name] = fetch(`data/${name}.json`).then(r => r.ok ? r.json() : Promise.reject(r.status)).then(m => {
+      for (const [f, b64] of Object.entries(m)) { if (AU[f]) continue; const bin = atob(b64), u = new Uint8Array(bin.length); for (let i = 0; i < bin.length; i++) u[i] = bin.charCodeAt(i); AU[f] = URL.createObjectURL(new Blob([u], {type: 'audio/mpeg'})); }
+    }).catch(e => { delete loaded[name]; throw e; });
+    return loaded[name];
+  }
+  function trackAudio(el, key){
+    let last = null;
+    el.addEventListener('play', () => { last = el.currentTime; });
+    el.addEventListener('seeking', () => { last = null; });
+    el.addEventListener('seeked', () => { last = el.currentTime; });
+    el.addEventListener('timeupdate', () => { if (el.paused) return; if (last != null) { const d = el.currentTime - last; if (d > 0 && d < 1.5) state.plays[key] = Math.round(((state.plays[key] || 0) + d) * 10) / 10; } last = el.currentTime; });
+  }
+
+  // ---------- saving: this browser always, the collection server when configured ----------
+  function saveLocal(){ try { localStorage.setItem(lsKey(), JSON.stringify(state)); } catch (e) {} }
+  function setStatus(){
+    const el = $('t-save'); if (!el) return;
+    el.textContent = !ENDPOINT ? 'Saved in this browser only' : serverOk === false ? 'Could not reach the server; saved in this browser, will retry' : serverOk ? 'Saved ' + new Date().toLocaleTimeString() : '';
+  }
+  async function post(body){
+    for (let i = 0; i < 3; i++) {
+      try {
+        const r = await fetch(ENDPOINT, {method: 'POST', body});   // text/plain: no CORS preflight
+        const j = await r.json();
+        if (j && j.ok) return true;
+        if (j && (j.error === 'bad_request' || j.error === 'too_large')) return false;
+      } catch (e) {}
+      await sleep(1000 * (i + 1));
+    }
+    return false;
+  }
+  let pushP = null, again = false;
+  function push(){
+    if (!ENDPOINT) return Promise.resolve(false);
+    if (pushP) { again = true; return pushP; }
+    pushP = (async () => { let ok; do { again = false; ok = await post(JSON.stringify({id: RID, state})); } while (again); pushP = null; serverOk = ok; setStatus(); return ok; })();
+    return pushP;
+  }
+  function save(){ state.updatedAt = new Date().toISOString(); saveLocal(); setStatus(); return push(); }
+  async function fetchServer(){
+    if (!ENDPOINT) return null;
+    try {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 8000);
+      const r = await fetch(ENDPOINT + '?r=' + encodeURIComponent(RID), {signal: ctl.signal}); clearTimeout(t);
+      const j = await r.json(); return j && j.ok && j.state && j.state.answers ? j.state : null;
+    } catch (e) { return null; }
+  }
+
+  function newState(version){
+    const r = rng(hash(S.seed + '|' + RID));
+    const order = shuffle(S.pages.map((_, i) => i), r);
+    const cardOrder = {};
+    S.pages.forEach(p => { cardOrder[p.id] = shuffle(p.cards.map(c => c.pid), r); });
+    return {schema: 3, rater: RID, version, test: TEST, order, cardOrder, cueOrder: shuffle(S.cue.map(c => c.cid), r), answers: {}, plays: {}, pageMs: {}, cue: {},
+            step: 0, consent: false, startedAt: new Date().toISOString(), updatedAt: null, done: false, ua: navigator.userAgent.slice(0, 200)};
+  }
+  // Version (A/B order) comes from the personal code: R01, R03, ... -> 1; R02, R04, ... -> 2. #v1 / #v2 override (testing).
+  function pickVersion(){
+    if (location.hash === '#v1') return 1; if (location.hash === '#v2') return 2;
+    const m = /^R(\d+)-/i.exec(RID); if (m) return (+m[1] % 2) ? 1 : 2;
+    return (hash(RID) % 2) + 1;
+  }
+  function setTop(){ const st = steps(), n = st.length - 1; $('top').hidden = step === 0; $('t-bar').value = step / n;
+    const s = st[step]; const pi = s && s[0] === 'p' ? state.order.indexOf(+s.slice(1)) + 1 : 0;
+    $('t-title').textContent = (pi ? `Page ${pi} / ${S.pages.length}` : s === 'cue' ? 'Emotion Check' : 'ParaDuplexBench User Study') + (state.test ? ' · test' : ''); }
+  function go(n){ document.querySelectorAll('audio').forEach(a => a.pause()); step = n; state.step = n; setTop(); render(); window.scrollTo({top: 0}); }
+
+  // ---------- screens ----------
+  function render(){
+    const s = steps()[step];
+    if (s === 'intro') return renderIntro();
+    if (s === 'cue') return renderCue();
+    if (s === 'done') return renderDone();
+    return renderPage(+s.slice(1));
+  }
+  function renderIntro(){
+    const resumed = state.step > 0;
+    $('app').innerHTML = `<h1>ParaDuplexBench User Study</h1>
+      <div class="box"><p>This study asks how people perceive the responses of spoken dialogue models. Each page shows one moment of a conversation: what the user said (text), the user's emotion (happy, angry or sad), and the user's audio. Below it, six different models each gave two responses (A and B) to that same moment.</p>
+      <p><b>For each model, answer two questions:</b></p>
+      <ul>
+        <li><b>Voice:</b> Which response's voice fits this user better right now?</li>
+        <li><b>Words:</b> Which response's words fit this user better right now?</li>
+        <li>If there is no difference, or nothing to judge, choose <b>=</b>. You do not have to pick a side.</li>
+      </ul>
+      <p class="small">You do not need to listen to every response to the end, but listen enough to judge. Please use headphones or earphones.</p>
+      <p class="small">There are ${S.pages.length} pages and a short emotion check at the end. Your progress is saved, so you can stop and continue later with the same link.</p></div>
+      ${state.test ? '<div class="warnbox">Test mode: you can move on without answering. This record is excluded from the analysis.</div>' : ''}
+      ${!ENDPOINT ? '<div class="warnbox">The collection server is not configured, so your answers are kept in this browser only. At the end you can save a response file and send it to the organizer.</div>' : ''}
+      <label class="chk"><input type="checkbox" id="consent" ${state.consent ? 'checked' : ''}> <span>I understand the task and agree to take part. My responses are stored under an anonymous rater code and used only for research analysis. I can stop at any time.</span></label>
+      <div class="nav"><span class="small mut">Rater code: ${esc(RID)}</span><button class="btn pri" id="start" ${state.consent ? '' : 'disabled'}>${resumed ? 'Continue' : 'Start'}</button></div>`;
+    loadBundle('s_' + S.pages[state.order[0]].id).catch(() => {});
+    $('consent').addEventListener('change', e => { state.consent = e.target.checked; $('start').disabled = !state.consent; });
+    $('start').addEventListener('click', () => { if (!state.consent) return; save(); go(Math.max(1, state.step)); });
+  }
+  function scale(name, val){
+    return `<div class="scale" data-k="${name}">${OPTS.map(([v, l, t]) => `<button type="button" data-v="${v}" title="${t}" aria-label="${t}" aria-pressed="${val === v}">${l}</button>`).join('')}</div>`;
+  }
+  function renderPage(pi){
+    const p = S.pages[pi], ans = state.answers[p.id] || (state.answers[p.id] = {});
+    const ids = state.cardOrder[p.id], flip = state.version === 2;
+    const cards = ids.map(id => { const c = p.cards.find(x => x.pid === id); return flip ? {pid: c.pid, a: c.b, b: c.a, ta: c.tb, tb: c.ta} : c; });
+    $('app').innerHTML = `<div class="ctx"><div style="display:grid;gap:6px"><div><div class="lab">Previous user utterance</div><p>${esc(p.prev)}</p></div><div><div class="lab">User says now</div><p>${esc(p.user)}</p></div></div>
+      <div style="display:grid;gap:6px;align-content:start"><div><div class="lab">Emotion</div><p class="emo">${esc(p.emotion)}</p></div><div><div class="lab">Listen to the user</div><audio controls preload="none" id="uaud"></audio></div></div></div>
+      <p class="legend">A ≫ = A is much better · A &gt; = A is slightly better · = = no difference · B &gt; = B is slightly better · B ≫ = B is much better</p>
+      <div class="grid" id="cards">${cards.map((c, k) => { const a = ans[c.pid] || {};
+        return `<article class="card ${a.va && a.ta ? 'done' : ''}" data-pid="${esc(c.pid)}"><h3>Model ${k + 1}<span>${a.va && a.ta ? '✓' : ''}</span></h3>
+          <div class="reply"><span class="hd">Response A</span><audio controls preload="none" data-f="${esc(c.a)}" data-key="${esc(c.pid)}:a"></audio><p>${esc(c.ta)}</p></div>
+          <div class="reply"><span class="hd">Response B</span><audio controls preload="none" data-f="${esc(c.b)}" data-key="${esc(c.pid)}:b"></audio><p>${esc(c.tb)}</p></div>
+          <div class="q"><span class="ql">${Q_VOICE}</span>${scale('va', a.va)}</div>
+          <div class="q"><span class="ql">${Q_WORDS}</span>${scale('ta', a.ta)}</div></article>`; }).join('')}</div>
+      <div class="nav"><button class="btn" id="back">Back</button><span class="small mut" id="cnt"></span><button class="btn pri" id="next">Next</button></div>`;
+    pageT0 = performance.now();
+    loadBundle('s_' + p.id).then(() => {
+      if ($('uaud')) { $('uaud').src = AU[p.uaudio] || ''; trackAudio($('uaud'), p.id + ':u'); }
+      document.querySelectorAll('#cards audio').forEach(el => { el.src = AU[el.dataset.f] || ''; trackAudio(el, el.dataset.key); });
+    }).catch(() => { $('cnt').textContent = 'Could not load the audio. Please reload the page.'; });
+    const nxt = state.order[state.order.indexOf(pi) + 1]; if (nxt != null) loadBundle('s_' + S.pages[nxt].id).catch(() => {});
+    const total = cards.length * 2;
+    const count = () => { let n = 0; cards.forEach(c => { const a = ans[c.pid] || {}; n += (a.va ? 1 : 0) + (a.ta ? 1 : 0); }); $('cnt').textContent = `${n} / ${total}`; $('next').disabled = n < total && !state.test; };
+    $('cards').addEventListener('click', e => { const b = e.target.closest('.scale button'); if (!b) return; const card = b.closest('.card'), k = b.parentElement.dataset.k;
+      const a = ans[card.dataset.pid] || (ans[card.dataset.pid] = {}); a[k] = b.dataset.v;
+      b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false'));
+      const done = a.va && a.ta; card.classList.toggle('done', !!done); card.querySelector('h3 span').textContent = done ? '✓' : ''; count(); saveLocal(); });
+    const leave = () => { state.pageMs[p.id] = Math.round((state.pageMs[p.id] || 0) + performance.now() - pageT0); };
+    $('back').onclick = () => { leave(); save(); go(step - 1); };
+    $('next').onclick = () => { leave(); save(); go(step + 1); };
+    count();
+  }
+  function renderCue(){
+    const flip = state.version === 2;
+    const items = state.cueOrder.map(cid => { const c = S.cue.find(x => x.cid === cid); return flip ? {cid, emotion: c.emotion, r1: c.r2, r2: c.r1} : c; });
+    $('app').innerHTML = `<h1>Emotion Check</h1><p class="small">The same person says the same sentence twice. Choose the recording that sounds like the emotion shown.</p>
+      <div id="cuelist">${items.map(c => `<div class="cuerow" data-cid="${esc(c.cid)}">
+        <div class="reply"><span class="hd">Recording 1</span><audio controls preload="none" data-f="${esc(c.r1)}" data-key="cue:${esc(c.cid)}:1"></audio></div>
+        <div class="reply"><span class="hd">Recording 2</span><audio controls preload="none" data-f="${esc(c.r2)}" data-key="cue:${esc(c.cid)}:2"></audio></div>
+        <div class="q"><span class="ql">Which sounds <span class="emo-q">${EMO[c.emotion]}</span>?</span><div class="scale two">${['1','2'].map(v => `<button type="button" data-v="${v}" aria-pressed="${state.cue[c.cid] === v}">Recording ${v}</button>`).join('')}</div></div></div>`).join('')}</div>
+      <div class="nav"><button class="btn" id="back">Back</button><span class="small mut" id="cnt"></span><button class="btn pri" id="next">Submit</button></div>`;
+    loadBundle('cue').then(() => document.querySelectorAll('#cuelist audio').forEach(el => { el.src = AU[el.dataset.f] || ''; trackAudio(el, el.dataset.key); })).catch(() => { $('cnt').textContent = 'Could not load the audio. Please reload the page.'; });
+    const count = () => { const n = items.filter(c => state.cue[c.cid]).length; $('cnt').textContent = `${n} / ${items.length}`; $('next').disabled = n < items.length && !state.test; };
+    $('cuelist').addEventListener('click', e => { const b = e.target.closest('.scale button'); if (!b) return; const cid = b.closest('.cuerow').dataset.cid; state.cue[cid] = b.dataset.v;
+      b.parentElement.querySelectorAll('button').forEach(x => x.setAttribute('aria-pressed', x === b ? 'true' : 'false')); count(); saveLocal(); });
+    $('back').onclick = () => { save(); go(step - 1); };
+    $('next').onclick = () => { state.done = true; state.doneAt = new Date().toISOString(); save(); go(step + 1); }; count();
+  }
+  function renderDone(){
+    $('app').innerHTML = `<h1>Done. Thank you.</h1>
+      <div class="box"><p id="dmsg">${ENDPOINT ? 'Sending your responses…' : 'Your responses could not be sent automatically. Please save the response file below and send it to the organizer.'}</p>
+      <div id="fallback" ${ENDPOINT ? 'hidden' : ''}><div style="display:flex;gap:8px;flex-wrap:wrap">${ENDPOINT ? '<button class="btn pri" id="retry">Try sending again</button>' : ''}<button class="btn" id="dl">Save response file</button></div>
+      <p class="small mut" id="dlmsg" style="margin-top:8px"></p><pre class="raw" id="raw" hidden></pre></div></div>
+      <div class="nav"><button class="btn" id="back">Go back and edit</button><span></span></div>`;
+    $('back').onclick = () => go(step - 1);
+    const fileText = () => JSON.stringify({id: RID, state}, null, 1);
+    $('dl').onclick = () => {
+      try { const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([fileText()], {type: 'application/json'})); a.download = 'pdb_responses_' + RID + '.json'; document.body.appendChild(a); a.click(); a.remove(); $('dlmsg').textContent = 'Saved. Please send this file to the organizer.'; }
+      catch (e) { $('raw').hidden = false; $('raw').textContent = fileText(); $('dlmsg').textContent = 'Could not save a file here. Copy all of the text below and send it to the organizer.'; }
+    };
+    const send = async () => { $('dmsg').textContent = 'Sending your responses…'; $('fallback').hidden = true;
+      const ok = await push();
+      if (!$('dmsg')) return;
+      if (ok) $('dmsg').textContent = 'Your responses are saved. You can close this window.';
+      else { $('dmsg').textContent = 'Your responses could not be sent to the server (they are kept in this browser). Try again, or save the response file and send it to the organizer.'; $('fallback').hidden = false; }
+    };
+    if ($('retry')) $('retry').onclick = send;
+    if (ENDPOINT) send();
+  }
+  function renderNoCode(){
+    $('app').innerHTML = `<h1>ParaDuplexBench User Study</h1><div class="warnbox">This link is missing your personal rater code. Please open the exact link you received from the organizer.</div>`;
+  }
+
+  // ---------- boot ----------
+  async function boot(){
+    const q = new URLSearchParams(location.search);
+    TEST = q.get('test') === '1';
+    RID = (q.get('r') || '').trim();
+    if (!RID && TEST) { RID = localStorage.getItem('pdb_test_id') || ('TEST-' + randId(6)); try { localStorage.setItem('pdb_test_id', RID); } catch (e) {} }
+    if (!CODE_RE.test(RID)) return renderNoCode();
+    if (TEST && !/^TEST-/.test(RID)) RID = 'TEST-' + RID;
+    const [study, cfg] = await Promise.all([fetch('data/study.json').then(r => r.json()), fetch('config.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
+    S = study; ENDPOINT = (cfg && typeof cfg.endpoint === 'string' && /^https:\/\//.test(cfg.endpoint)) ? cfg.endpoint : '';
+    let local = null; try { local = JSON.parse(localStorage.getItem(lsKey()) || 'null'); } catch (e) {}
+    const remote = await fetchServer();
+    let existing = local;
+    if (remote && (!local || String(remote.updatedAt || '') > String(local.updatedAt || ''))) existing = remote;
+    state = existing && existing.schema === 3 ? existing : newState(pickVersion());
+    state.test = TEST || !!state.test;
+    S.pages.forEach(p => { if (!state.cardOrder[p.id]) state.cardOrder[p.id] = shuffle(p.cards.map(c => c.pid), rng(hash(S.seed + '|' + p.id + '|' + RID))); });
+    { const cids = new Set(S.cue.map(c => c.cid)); state.cueOrder = (state.cueOrder || []).filter(c => cids.has(c)); S.cue.forEach(c => { if (!state.cueOrder.includes(c.cid)) state.cueOrder.push(c.cid); }); }
+    state.step = Math.min(state.step || 0, steps().length - 1);
+    if (existing === local && local && remote !== local && ENDPOINT) push();   // browser copy is newer than the server's: resend
+    step = 0; setTop(); render();
+  }
+  boot().catch(() => { $('app').innerHTML = '<p class="loading">Could not load the study materials. Please reload the page.</p>'; });
+})();
+</script>
+</body>
+</html>

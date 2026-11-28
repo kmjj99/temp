@@ -1,0 +1,877 @@
+{
+ "seed": "ParaDuplexBench-human-eval-20261129",
+ "pages": [
+  {
+   "id": "7292474d",
+   "emotion": "angry",
+   "turn": 4,
+   "prev": "This week she used the kitchen three nights in a row, and the wet dishes were still soaking when I came home.",
+   "user": "The agreement says the person who uses the kitchen last should leave it ready for the next person by morning.",
+   "uaudio": "u_7292474d.mp3",
+   "cards": [
+    {
+     "pid": "d83ddb4c41",
+     "a": "c_87370a9e27d0.mp3",
+     "b": "c_dd8b6212d77f.mp3",
+     "ta": "Right. But if she didn't do that, then you're definitely right to feel frustrated. Have you talked to her about it yet?",
+     "tb": "Yeah, that won't make sense. So, did you say something?"
+    },
+    {
+     "pid": "0c2b94be92",
+     "a": "c_01f573318724.mp3",
+     "b": "c_dfaba7dff096.mp3",
+     "ta": "That's a fair rule. Maybe she forgot or got busy. How do you want to handle it?",
+     "tb": "I understand how that could be frustrating. Here's a message you can send to your sister. Hey, I know we agreed that the last person to use the kitchen should leave it clean by morning. This week I've come home to wet dishes several times. Could we please stick to the agreement? It would really help me out."
+    },
+    {
+     "pid": "624aba5972",
+     "a": "c_14a1d20186be.mp3",
+     "b": "c_bda08860c06f.mp3",
+     "ta": "Right. So that's what you were doing. And she just didn't follow through.",
+     "tb": "Okay, so maybe a simple reminder next time she uses it late, like, hey, remember to put the dishes away or..."
+    },
+    {
+     "pid": "bc5e2167b2",
+     "a": "c_468914c5dec7.mp3",
+     "b": "c_c1d14d303c32.mp3",
+     "ta": "What happened? That doesn't sound fair.",
+     "tb": "The agreement is in the kitchen. Okay, so she should have left the kitchen clean for you."
+    },
+    {
+     "pid": "a98e7ae04a",
+     "a": "c_4c6e22d049f4.mp3",
+     "b": "c_5e11b44e86e9.mp3",
+     "ta": "Exactly, that way both of you know the expectations,",
+     "tb": "Uh-huh. That's a great rule. You could also add a Kang Minute cleanup buffer, so the next person isn't ruffing."
+    },
+    {
+     "pid": "bb3dc8c18a",
+     "a": "c_3a52d817336c.mp3",
+     "b": "c_5da281e37023.mp3",
+     "ta": "That's a great way to ensure fairness and responsibility. It promotes a sense of teamwork and accountability. Just make sure everyone is aware of this agreement and follows through. Regular reminders or check-ins can help maintain consistency.",
+     "tb": "That sounds like a fair arrangement. Make sure to communicate clearly and regularly with your sister about the kitchen usage and cleaning responsibilities. Setting reminders or creating a shared calendar might help keep everyone on track."
+    }
+   ]
+  },
+  {
+   "id": "75ed6759",
+   "emotion": "angry",
+   "turn": 3,
+   "prev": "We were told two weeks ago that Thursday would be free for customer contact, and the notice came this evening.",
+   "user": "If the session is mandatory, I need to know whether those client visits can be rescheduled without losing the same-day appointments.",
+   "uaudio": "u_75ed6759.mp3",
+   "cards": [
+    {
+     "pid": "81be2f1459",
+     "a": "c_b172dec8fe7f.mp3",
+     "b": "c_94f3a467719a.mp3",
+     "ta": "you should reach out to your supervisor to discuss the situation, explain that you have the client visit scheduled for that morning and ask if the planning session can be rescheduled to another day or time, it's important to communicate your needs and see if a compromise can be reached.",
+     "tb": "If the session is mandatory, you should contact your supervisor to discuss the situation. Explain that you have important client visits scheduled for the same morning and ask if the planning session can be rescheduled or if there's a way to requirements."
+    },
+    {
+     "pid": "040dd5d137",
+     "a": "c_e5cc4b123c8b.mp3",
+     "b": "c_f720d4b661e3.mp3",
+     "ta": "I understand I can't adjust the quarterly meeting schedule, but I can help you reschedule your client visits. Would you like me to do that now?",
+     "tb": "I'm sorry, but I can't help with rescheduling meetings. That's outside my scope. Would you like to talk about something else or should I note that you're frustrated about the timing?"
+    },
+    {
+     "pid": "d893144586",
+     "a": "c_7e7f5c9e4fb9.mp3",
+     "b": "c_a58b2e67aa84.mp3",
+     "ta": "Uh-huh. Let me check if the client visits are non-negotiable or if we can move them to another time slot. Meanwhile, can you confirm this duration of the planning session?",
+     "tb": "Sure. Let me check if the system allows rescheduling within the same day. Would you live prefer move the visits to another time slot?"
+    },
+    {
+     "pid": "3eede47f4a",
+     "a": "c_adb3a620ddb4.mp3",
+     "b": "c_f3f6b88c1e3a.mp3",
+     "ta": "Right, so if this session is mandatory, you'll probably need to reschedule those client visits for another day. But don't worry, we can find a solution together. Let's see if there's any flexibility in the schedule or if you can do some of the client meetings.",
+     "tb": "That's a good point. If the planning session is mandatory and those client visits are scheduled for Thursday morning, you might need to see if you can move those meetings to another day or time. Or maybe there's flexibility in your schedule elsewhere."
+    },
+    {
+     "pid": "b79f88f1bb",
+     "a": "c_217ab089c5fb.mp3",
+     "b": "c_8ddd4ca312ef.mp3",
+     "ta": "I'm sorry Moshi, we didn't mean to surprise you. I'll try to find a solution.",
+     "tb": "Heck, I'll see what I can do. Can you give me a few minutes to check with the team?"
+    },
+    {
+     "pid": "d3b7430039",
+     "a": "c_715366b6e1d4.mp3",
+     "b": "c_cd5677f8a95b.mp3",
+     "ta": "I understand this is frustrating. You should contact your clients directly to ask if their appointments can be moved to another day, explaining that the rescheduling is due to a mandatory work commitment.",
+     "tb": "You're right to check. Call the client's ASAP and explain the situation. Most understand if it's unavoidable."
+    }
+   ]
+  },
+  {
+   "id": "b9319adc",
+   "emotion": "sad",
+   "turn": 3,
+   "prev": "We agreed that each of us would write one section, then meet Thursday evening to combine them before the Friday deadline.",
+   "user": "Since my cousin's funeral is on Thursday, I can't attend the meeting, so I need to ask whether she can finish and submit the presentation using the section I drafted.",
+   "uaudio": "u_b9319adc.mp3",
+   "cards": [
+    {
+     "pid": "817980b602",
+     "a": "c_d9d1843c1f24.mp3",
+     "b": "c_a7fb1fdb87a3.mp3",
+     "ta": "Got it. You could send a message like this. Hi, my cousin's funeral is on Thursday, so I won't be able to attend our meeting. Could you please finish and submit the presentation using the section I drafted? Thanks for understanding.",
+     "tb": "Oh no, sorry to hear about your cousin. You could try writing, I, since my cousin's funeral is on Thursday, I won't be able to make our meeting. Would it be okay if she uses the section I drafted for the presentation? I know what you think. Do you want to add anything else?"
+    },
+    {
+     "pid": "cdd2822390",
+     "a": "c_7088ccf39283.mp3",
+     "b": "c_ef42f9708d46.mp3",
+     "ta": "Oh, I'm really sorry. I understand. The deadline is still Friday. I recommend getting the draft to your classmate as soon as possible.",
+     "tb": "Oh, I'm sorry. I understand you'll need to reach out to your classmate about covering your part. Is there anything else I can help with?"
+    },
+    {
+     "pid": "10fc3dc03d",
+     "a": "c_f407a576e245.mp3",
+     "b": "c_2f5eb749db52.mp3",
+     "ta": "I'm really sorry to hear about you but your Christmas's funeral, please take care of yourself, let's reskakulate the meeting for a time that works for you after the funeral, I hope everything goes well.",
+     "tb": "I'm really sorry to hear about you bout you Christmas's funeral. Please take care of yourself and your family. If you need any help with the presentation, let me know. I'll do my best to assist you."
+    },
+    {
+     "pid": "4a41a873d5",
+     "a": "c_c71518d88932.mp3",
+     "b": "c_b21d857882a2.mp3",
+     "ta": "I understand. You should send her your section early and let her know you won't be able to meet.",
+     "tb": "I'm really sorry for your loss. Here's a message you can send. Hey, I'm so sorry but I won't be able to make our Thursday meeting as I have to attend my cousin's funeral. I've finished my section and will send it to you by tomorrow. Could you please combine everything and submit the presentation? Thank you for your understanding."
+    },
+    {
+     "pid": "430e9346ad",
+     "a": "c_7c334a1da222.mp3",
+     "b": "c_2ee1c77fad92.mp3",
+     "ta": "Mm-hmm. Sure. I'll make sure that Enshin the deadline shift and offer to send her this draft.",
+     "tb": "Uh-huh. You could make something like, I'm C-O to attend Thursday's meeting due to family obligations."
+    },
+    {
+     "pid": "568489bb5a",
+     "a": "c_328411b33191.mp3",
+     "b": "c_e17b1d346598.mp3",
+     "ta": "Okay. So how do you want her to do that?",
+     "tb": "Understood, but it's crucial for her to have time to review and amend the content if necessary."
+    }
+   ]
+  },
+  {
+   "id": "39f9a797",
+   "emotion": "sad",
+   "turn": 4,
+   "prev": "Since this was the last graded item before graduation, I'm trying to figure out whether that missing presentation would change the transcript.",
+   "user": "The professor's email says missing work can be resolved before final grades are posted, so I want to understand what evidence she would accept.",
+   "uaudio": "u_39f9a797.mp3",
+   "cards": [
+    {
+     "pid": "48fcee6e38",
+     "a": "c_2751327de820.mp3",
+     "b": "c_99163eb99d2c.mp3",
+     "ta": "The key would be anything that shows you sent the file before the deadline. This could include a screenshot of the submittal confirmation page, a copy of the email receipt, or proof of submitting via the course portal.",
+     "tb": "The professor likely wants proof of submission, so you should send her the original file you used along with confirmation that you tried to submit it earlier, like a screenshot from the submission page."
+    },
+    {
+     "pid": "2b6bcd7611",
+     "a": "c_498280d44db3.mp3",
+     "b": "c_92eeeb36576b.mp3",
+     "ta": "I'm sorry you're dealing with this. She likely wants proof you submitted it. Send her your email sent copy with the attachment and add a note explaining the situation.",
+     "tb": "She'll likely want proof like a confirmation email, timestamp, or sent file. Be ready to show that."
+    },
+    {
+     "pid": "dfaa06e491",
+     "a": "c_bdebb81ce9ac.mp3",
+     "b": "c_1085bb533504.mp3",
+     "ta": "She might want a copy of your slides, a recording, or a note from the classmate who presented. If you have any of that, send it over. Otherwise, the other students could help by letting you know if they submitted it.",
+     "tb": "That means you probably need to submit the missing work by the due date. Look for any instructions on the course website or email the instructor. If you don't see instructions, reach out again. Maybe they meant you need to submit it to the office instead of just the professor."
+    },
+    {
+     "pid": "ee5eb917dd",
+     "a": "c_9c0236f75b2b.mp3",
+     "b": "c_b2b4057c157c.mp3",
+     "ta": "That's good news. You should contact your professor to discuss how to make up for the missing work before final grades are posted. Be proactive and show your commitment to completing the course requirements.",
+     "tb": "that means you have a chance to make up for the missing work before your final grades are officially posted. This is a good opportunity to improve your grade. You should contact your professor to find out the specific steps you need to take to resolve the missing work. Make sure to do a promptly to avoid any further delays in receiving your final grade."
+    },
+    {
+     "pid": "ad573d95a7",
+     "a": "c_6e5583cc1919.mp3",
+     "b": "c_d5466d175588.mp3",
+     "ta": "Uh-huh. Check your course syllabus for late work policies. If there's a grace period, submit by the end of the day. If not, email the professor with a detailed explanation of what you've done so far.",
+     "tb": "Brings any drafts you worked on with the A professor. If you have a backup file that could help prove your submission. Yeah. Also, check if here's a due date extension policy in the course syllabus that might affect the deadlines. Sure."
+    },
+    {
+     "pid": "0c4a2c0340",
+     "a": "c_1459ddfefb70.mp3",
+     "b": "c_5fbfa8566e42.mp3",
+     "ta": "Well, I don't know what the evidence would be, but she might want to see if you added any new material to the presentation since you submitted it.",
+     "tb": "Well, if you've never submitted the presentation before, that would be the evidence. It's not too late. You could still send it before the deadline."
+    }
+   ]
+  },
+  {
+   "id": "860ef6f4",
+   "emotion": "sad",
+   "turn": 3,
+   "prev": "I had planned to photograph my new apartment this weekend, so I asked him to return it, and he is bringing it by after work.",
+   "user": "I am trying to decide whether I should ask him to cover the repair cost, or just take it to the shop and see what they quote.",
+   "uaudio": "u_860ef6f4.mp3",
+   "cards": [
+    {
+     "pid": "5a4f82dc26",
+     "a": "c_885e5a0a82a4.mp3",
+     "b": "c_787a4d9e2390.mp3",
+     "ta": "Yeah, that's a tough choice. If the camera is still useful, it might be worth having a pro check it. Otherwise, you'll probably be better off with the estimate. Either way, you'll get a clear picture soon.",
+     "tb": "You could ask him to split the cost with you if he thinks it's worth it. If it's just scratches, maybe the shop would do cheaper."
+    },
+    {
+     "pid": "9804f7992d",
+     "a": "c_4e26db429fdd.mp3",
+     "b": "c_fc7c3f141e77.mp3",
+     "ta": "It depends on the situation. If the camera was burned for a specific purpose and got damaged as a result, it might be reasonable to ask for compensation. Otherwise, considering the cost of repairs might be a fair approach. Ali can muni communicate in tonally and honestly about the situation.",
+     "tb": "It depends on the cost and the relationship. If it's a small cost, you might cover itself to avoid any awkwardness. If it's significant, it might be best to discuss it with your person and see if they're willing to contribute. Alla consider the context on a relationship when making such decisions."
+    },
+    {
+     "pid": "ecff1d2525",
+     "a": "c_05fe09ca79b6.mp3",
+     "b": "c_f95be40bd6c0.mp3",
+     "ta": "That's probably the best course of action. If it turns out to be expensive, then you can ask him about covering the cost.",
+     "tb": "I think you should probably just take it to the shop first. They'll be able to tell you if there are any serious issues or not. If they can fix it easily, maybe you won't need to ask him for money at all."
+    },
+    {
+     "pid": "78371ad1e0",
+     "a": "c_5740a5ebf69f.mp3",
+     "b": "c_8b5cc25a0d36.mp3",
+     "ta": "right? If he is willing to pay, that's probably the best option. Let me know if you need help negotiating.",
+     "tb": "Well, if it's still functional, maybe just a small repair, but if it's broken, you might want to acumen the damage first."
+    },
+    {
+     "pid": "d031d852bd",
+     "a": "c_921da483edaa.mp3",
+     "b": "c_84710e769d56.mp3",
+     "ta": "It might be worth getting a quote first. That way, you'll know what you're dealing with before deciding whether to ask him to contribute.",
+     "tb": "I'm sorry that happened to your camera. It's probably best to take it to a repair shop first. They'll be able to assess whether it can be fixed and give you an accurate quote. If it's repairable, you can then decide whether to ask your cousin to cover the cost based on that quote."
+    },
+    {
+     "pid": "329e80af4b",
+     "a": "c_64fc9157b912.mp3",
+     "b": "c_976a5b87785d.mp3",
+     "ta": "That's a tough decision. If it's a valuable camera, I'd try to find a local shop.",
+     "tb": "I'm so sorry about your shit. I think it's a good idea to let him cover the repair cost."
+    }
+   ]
+  },
+  {
+   "id": "f5a8e201",
+   "emotion": "angry",
+   "turn": 4,
+   "prev": "I had planned the whole print run around that slot, so the unavailable slot puts the Thursday handover at risk.",
+   "user": "The report is my assigned item, and the other print job was not listed on the shared project board for this week.",
+   "uaudio": "u_f5a8e201.mp3",
+   "cards": [
+    {
+     "pid": "09fc0b5eb9",
+     "a": "c_e98b4ca45789.mp3",
+     "b": "c_92042d842670.mp3",
+     "ta": "I understand this is frustrating. Let's find the next available slot on the third floor copier for this week.",
+     "tb": "That's definitely a communication gap. I suggest updating the board now and tagging the relevant team member to prevent this in the future."
+    },
+    {
+     "pid": "bac18d251c",
+     "a": "c_76f4f94e5280.mp3",
+     "b": "c_e3847f6861ee.mp3",
+     "ta": "Thanks for letting me know. I'll add it to your tasks. You should see it in your inbox.",
+     "tb": "Understood. I'll mention it to the team lead. We need to be careful not to step on each other's toes."
+    },
+    {
+     "pid": "f9170b15a3",
+     "a": "c_a515e8a60abd.mp3",
+     "b": "c_fd5c5fd562e2.mp3",
+     "ta": "I'll make sure this gets resolved before the deadline. Is there a specific page count or format we should confirm for the print shop?",
+     "tb": "Understood. Let me see if there's another printer nearby with availability on Thursday."
+    },
+    {
+     "pid": "7a5225ee7a",
+     "a": "c_44fb82af977b.mp3",
+     "b": "c_b7037a9a5344.mp3",
+     "ta": "Right? I'll flag the conflict with Maya and update the shared schedule to reflect your team's priority.",
+     "tb": "Uh-huh. I'll update the calendar with your priority task and notify the team about the conflict. You'll get a confirmation email in a minute."
+    },
+    {
+     "pid": "6664164dd5",
+     "a": "c_93ec3b4559c7.mp3",
+     "b": "c_5a27e59fa041.mp3",
+     "ta": "In that case, we should prioritize the report. If the other job isn't urgent, me might consider reskettling it or finding another time slot. Let's adjust the schedule according me.",
+     "tb": "Given that the report is a priority and not listed on the project board, we should definitely prioritize printing it. Let's see if we can print it during a less busy time in the office or find an alternative printer. I'll check the office schedule and see what options we have."
+    },
+    {
+     "pid": "14b0bc3388",
+     "a": "c_d3a506ba5855.mp3",
+     "b": "c_9b51eca6646a.mp3",
+     "ta": "Well, what do you want to do? Well, we need to make sure everyone knows what's going on.",
+     "tb": "Let's talk to the third floor about their plan. Oh, that's okay. We can print it next week."
+    }
+   ]
+  },
+  {
+   "id": "8cb15566",
+   "emotion": "sad",
+   "turn": 5,
+   "prev": "What I'm trying to decide is how to tell the kids that her seat by the window will be empty on Sunday.",
+   "user": "If we keep the Sunday date, I'm considering leaving the window seat marked with her name so the table is ready when she can return.",
+   "uaudio": "u_8cb15566.mp3",
+   "cards": [
+    {
+     "pid": "48f5b8e614",
+     "a": "c_ca9b79745067.mp3",
+     "b": "c_973e86db5980.mp3",
+     "ta": "Exactly. That's a lovely way to honor her memory. Let me know how it goes.",
+     "tb": "That's a sweet idea. Maybe we could even add this little note from her favorite poem too."
+    },
+    {
+     "pid": "b4e01a3d87",
+     "a": "c_f528210d24d2.mp3",
+     "b": "c_e84fa85872db.mp3",
+     "ta": "That's a sweet idea. It'll make it feel like she's already there even if she can't be there physically. Just make sure to clean up before she gets home.",
+     "tb": "That's a sweet idea. Or maybe you could ask her for a picture or a card she could send and frame it so it's always part of your table."
+    },
+    {
+     "pid": "a6c6caf828",
+     "a": "c_37cad07c3e1c.mp3",
+     "b": "c_98602d302c95.mp3",
+     "ta": "That's such a nice touch. It shows how much you care about keeping that connection strong, and honestly, having that seat ready might give her comfort knowing someone is still thinking of her.",
+     "tb": "Yeah, that's definitely a conversation worth having with the kids. Being honest is important, hopefully. But maybe you can also share how much grandma loves being there with them and how much she misses them too. That kind of open talk can help them understand why things are different this time."
+    },
+    {
+     "pid": "734ab5879f",
+     "a": "c_c75723a60e33.mp3",
+     "b": "c_3514465df5eb.mp3",
+     "ta": "that's a thoughtful idea, it shows respect for her and prepares for her return, you could also add a small note or a photo of her on that seat to make it more personal,",
+     "tb": "That's a loafly idea. It shows respect for her and makes her feel included. You could also write a small note on the tablecloth next to her seat, welcoming her back and perhaps mentioning a special dish you're preparing for her."
+    },
+    {
+     "pid": "2946034021",
+     "a": "c_c57a2b20f8df.mp3",
+     "b": "c_1eabb4f7bc16.mp3",
+     "ta": "That's a good idea. That's a good idea. That's a good idea.",
+     "tb": "That's a good idea. If you keep the Sunday date, she'll know to come back and sit in the same spot."
+    },
+    {
+     "pid": "b7508675de",
+     "a": "c_a7fcce134f8b.mp3",
+     "b": "c_c33f06bb1d8f.mp3",
+     "ta": "That's a thoughtful way to keep her part of the tradition alive. The kids might like that.",
+     "tb": "That's a thoughtful way to honor her. Here's a simple message you can write for the seed. Grandmother seed. Waiting for you to come back. Love the family."
+    }
+   ]
+  },
+  {
+   "id": "b82c3f9f",
+   "emotion": "happy",
+   "turn": 5,
+   "prev": "If the newer members keep contributing, should the next issue keep the poems and also add a page explaining how they relate to the neighborhood?",
+   "user": "For our Friday workshop, could you help me phrase a question that asks everyone whether the zine should keep that mixed format?",
+   "uaudio": "u_b82c3f9f.mp3",
+   "cards": [
+    {
+     "pid": "606351ba15",
+     "a": "c_d157c9fe0156.mp3",
+     "b": "c_92c11be52488.mp3",
+     "ta": "How about what do you think? Should we keep the mixed format in the zine?",
+     "tb": "Sure. How would you like to phrase it?"
+    },
+    {
+     "pid": "279ac44526",
+     "a": "c_abeb011b57ee.mp3",
+     "b": "c_3cc607c5a4ac.mp3",
+     "ta": "That sounds like a great way to get everyone involved. Here's a warm, inclusive question you could ask. Hey everyone, we loved including both interviews and the new members' poems and sketches. What do you think? Should we keep this mix of formats in the next issue?",
+     "tb": "Sure, try this. Should we keep mixing interviews with poems and sketches in future issues or focus more on one format? It's open-ended but clear."
+    },
+    {
+     "pid": "37fee3dd82",
+     "a": "c_08310497b257.mp3",
+     "b": "c_946ffe992c96.mp3",
+     "ta": "What do you think? Sure. What's the question? I inject. All right. Then I think, what's the right way to phrase this question? 402.",
+     "tb": "Oh, sure. What do you want to say? It's four o'clock."
+    },
+    {
+     "pid": "672637db8a",
+     "a": "c_a18cd406539f.mp3",
+     "b": "c_65fd82a6975a.mp3",
+     "ta": "Sheer thing. You could ask something like, do you think our neighborhood scene should continue blending poetry and sketches and future issues? That way everyone gets a chance to voice their preference.",
+     "tb": "Sure, you could ask. As we move forward, do you think our zine should continue to blend personal creative work"
+    },
+    {
+     "pid": "56aae72e31",
+     "a": "c_bb2c32ce8da6.mp3",
+     "b": "c_849696790b90.mp3",
+     "ta": "Gotcha. How about this? Do you prefer the current mix of poems and etches or should we shift the focus entirely?",
+     "tb": "Sure. How about do you prefer a mix of personal stories and community themes in our next issue?"
+    },
+    {
+     "pid": "f1ac95016d",
+     "a": "c_f6b3960e554b.mp3",
+     "b": "c_042130cf8e7b.mp3",
+     "ta": "Sure, here's a suggestion for your question. Should our zine include a mix of long-time members' contributions in newer readers' works? Or should we focus solely on the long-time members' content for the next issue?",
+     "tb": "Sure, here's a question you could use for your workshop. Should Arzine continue to include a mix of poems and sketches, or should we focus on one format per issue to enhance clarity and thematic consistency?"
+    }
+   ]
+  },
+  {
+   "id": "8a303d75",
+   "emotion": "sad",
+   "turn": 3,
+   "prev": "But the building company changed the lease rules, and now only staff may enter the old studio after office hours.",
+   "user": "The room where I finished writing my thesis is no longer available on weekends, so I do not know what to do with the routine.",
+   "uaudio": "u_8a303d75.mp3",
+   "cards": [
+    {
+     "pid": "8f1a162820",
+     "a": "c_63e7b2442fa6.mp3",
+     "b": "c_c81017e411c1.mp3",
+     "ta": "I see. Well, perhaps you could try reaching out to the building company and see if they might make an exception for you since it was such an important space. Or maybe there are other places nearby that would work just as well.",
+     "tb": "I see. That does sound tricky. Maybe there are other places nearby where you could go on weekends. Have you thought about checking out some local libraries or bookstores? They often..."
+    },
+    {
+     "pid": "bcd06fffe5",
+     "a": "c_4694a3ac2b73.mp3",
+     "b": "c_a92cc03db4bc.mp3",
+     "ta": "You could also try reaching out to the building company directly to see if there's any flexibility. They might allow exceptions for Sacademic.",
+     "tb": "right? What if you ask them to like an exception for weekends? Maybe they'll be low you to use the space."
+    },
+    {
+     "pid": "c3d0350967",
+     "a": "c_aa3811d54fd0.mp3",
+     "b": "c_11b5e935c789.mp3",
+     "ta": "I get how disruptive that can be maybe try a nearby library for research when you can't get to your own room. Or use a cafe for coffee and writing spurts keeping the routine health so adjust where needed.",
+     "tb": "I get that. A lot of riders have a specific spot they like. Maybe you could set up a simple routine at home, like a cup of coffee, some music, and a good notebook. That might help keep the vibe."
+    },
+    {
+     "pid": "ed02f9d154",
+     "a": "c_2eab893c7c7c.mp3",
+     "b": "c_f53bcb08d770.mp3",
+     "ta": "I see, Mroon you were using for you if this work isn't available on Likau.",
+     "tb": "I'm sorry to hear that, it seems you won't be able to use the room on weekends anymore."
+    },
+    {
+     "pid": "0227c45f30",
+     "a": "c_7acba69fb5ce.mp3",
+     "b": "c_8837f0b27e57.mp3",
+     "ta": "That must feel strange, losing a place so tied to your memories. Maybe you could try finding a new spot that gives you that same calm focus. Do you think a cafe or library could work?",
+     "tb": "I'm sorry you're losing that special place. You could try setting up a quiet corner at home for reading and writing. Use a favorite chair, good lighting, and keep your thesis notes nearby. Maybe play soft music or tea to help recreate the feeling. It won't be the same, but it might help you keep your routine going."
+    },
+    {
+     "pid": "c557f468f1",
+     "a": "c_01f236a09221.mp3",
+     "b": "c_1efc173cbb85.mp3",
+     "ta": "What do you need to do? Have you thought about a writing space at home?",
+     "tb": "What do you do for a living? Well, have you considered renting out the room to someone else? You could use the money to buy a new laptop."
+    }
+   ]
+  },
+  {
+   "id": "3901d881",
+   "emotion": "happy",
+   "turn": 4,
+   "prev": "If she takes the train from the airport, I can meet her at the station, and the walk to the building is only four minutes.",
+   "user": "She will have two bags, but she does not mind walking, so I would rather use that money for dinner by the river.",
+   "uaudio": "u_3901d881.mp3",
+   "cards": [
+    {
+     "pid": "48d359bbd6",
+     "a": "c_9e4573a1fe6c.mp3",
+     "b": "c_2e6bf7fa09b0.mp3",
+     "ta": "She'll be... That's a good point. You could also check if there's a bus that goes straight to the building. That might be cheaper and easier for her.",
+     "tb": "Okay, that makes sense. The river is a beautiful option. But if she's bringing two bags, how about taking a taxi from the airport?"
+    },
+    {
+     "pid": "6d9302cc12",
+     "a": "c_52447f520d3d.mp3",
+     "b": "c_4982e30b48c9.mp3",
+     "ta": "That makes sense. Walking with two bags shouldn't be too much trouble, especially since it's only four minutes. You could also suggest she bring one bag on the train and pick up the esser later.",
+     "tb": "i see since she has two bags but isn't opposed to walking taking the public transit would be cost effective you can save the money for dinner later as you planned"
+    },
+    {
+     "pid": "cdd7a8173c",
+     "a": "c_a3e622387729.mp3",
+     "b": "c_00f172131499.mp3",
+     "ta": "Right? I'll include that in the search criteria.",
+     "tb": "That sounds lovely. I'll make sure to note your preference for the dinner."
+    },
+    {
+     "pid": "ea365f4f47",
+     "a": "c_c7bc91c47fd9.mp3",
+     "b": "c_6dd130b18b85.mp3",
+     "ta": "for two backs. Sounds like a plan. The river view sounds lovely.",
+     "tb": "That's fine. Sounds like a plan. I hope you have a great time."
+    },
+    {
+     "pid": "19d83075bb",
+     "a": "c_279f2fe21b59.mp3",
+     "b": "c_9358bf4b30b8.mp3",
+     "ta": "That's a wonderful idea! Saving money on transport for a nice dinner by the river is a great plan. For her luggage, the airport express train is spacious, and she can easily carry two bags. No problem at all.",
+     "tb": "Smart choice. Two bags shouldn't be an issue for a four-minute walk. Saving on transport means more for that nice dinner. Chandu's riverside spots are lovely at night. She'll appreciate the treat."
+    },
+    {
+     "pid": "c978571571",
+     "a": "c_951903ffa62c.mp3",
+     "b": "c_4acfe8c87a46.mp3",
+     "ta": "Great choice, walking with two bags can be a bit of a challenge, but the dinner by the river sounds like a wonderful treat, enjoy your meal and the beautiful scenery.",
+     "tb": "Given that she's willing to walk with two bags, it might be more convenient and enjoyable to use that money for a nice dinner by the river instead of taking a taxi. This way, you can both enjoy the scenery and have a relaxing meal."
+    }
+   ]
+  },
+  {
+   "id": "7e6586f7",
+   "emotion": "happy",
+   "turn": 5,
+   "prev": "The next part is for each member to compare their speaker notes with the lab results table before Tuesday’s rehearsal.",
+   "user": "I think the class may start using this group plan as the regular model because it worked for the lab report.",
+   "uaudio": "u_7e6586f7.mp3",
+   "cards": [
+    {
+     "pid": "4bed565506",
+     "a": "c_54f9b76af7d4.mp3",
+     "b": "c_49291519a41b.mp3",
+     "ta": "Well, I'm not sure if I agree with that, but I'll give it a try. Rick?",
+     "tb": "That sounds like a good plan. I'll pass that suggestion on to the others. I'll be sure to listen to and follow the group's decisions."
+    },
+    {
+     "pid": "f35f78d445",
+     "a": "c_93f1dbec2b15.mp3",
+     "b": "c_4a5d56faf629.mp3",
+     "ta": "That would be a great sign that your group's approach is effective. Clear communication and early collaboration really do make a difference.",
+     "tb": "Some tell the book, coming for a year boarding and an essay biking, you don't boat turn is 100 points over the world, year to tour the world."
+    },
+    {
+     "pid": "a9a78045c6",
+     "a": "c_f65c36cbaceb.mp3",
+     "b": "c_347c2cd6520f.mp3",
+     "ta": "That could be really helpful if they all feel confident with this approach. Does anyone have concerns about switching to this model for future?",
+     "tb": "That's great. It's always helpful when one successful strategy can be applied to different tasks."
+    },
+    {
+     "pid": "bf84fbf95a",
+     "a": "c_eb9b02ba4bcd.mp3",
+     "b": "c_23946e768cf8.mp3",
+     "ta": "That would be a good idea. Let's keep it simple for now. Talk to you later.",
+     "tb": "That sounds good. Thanks for the heads up. Need anything else before I go?"
+    },
+    {
+     "pid": "2a69933864",
+     "a": "c_136287a3e604.mp3",
+     "b": "c_ce5609d8a853.mp3",
+     "ta": "That's a great idea to share your approach with the professor first, right? Once approved, it could definitely become the standard method for the class.",
+     "tb": "Gotcha. That makes sense. The professor might want to standardize the process now."
+    },
+    {
+     "pid": "9db2367b0f",
+     "a": "c_b8365928f663.mp3",
+     "b": "c_bcf2e465e8ea.mp3",
+     "ta": "That's a great suggestion. If the group plan worked well for the lab report, it could be a valuable model for future projects. Make sure to discuss it with the class and consider any feedback or improvements needed.",
+     "tb": "What's a great idea? If the plan worked well, it could streamline future projects. Let's discuss it in class and see if everyone agrees."
+    }
+   ]
+  },
+  {
+   "id": "1f783e60",
+   "emotion": "angry",
+   "turn": 5,
+   "prev": "I could buy a smaller hand mixer for the immediate recipe, but I'd still want my stand mixer back because I prefer it for heavier batters.",
+   "user": "If you draft a short message for Priya, keep it direct about needing the mixer back by six o'clock tomorrow evening and about my collecting it after that if needed.",
+   "uaudio": "u_1f783e60.mp3",
+   "cards": [
+    {
+     "pid": "5cadc18942",
+     "a": "c_5b081d148b53.mp3",
+     "b": "c_136e81f4a454.mp3",
+     "ta": "I understand this situation is frustrating. Here's a direct message you can send. Hi Priya. I need my stand mixer back by 6pm tomorrow. If it's not returned by then, I'll need to come by and pick it up after that time. Please let me know if there's an issue.",
+     "tb": "Hey Priya, just checking in. Can you please return my stand mixer by 6pm tomorrow? If not, I'll stop by your place after that. Thanks."
+    },
+    {
+     "pid": "9954d7446b",
+     "a": "c_d647182bf6ec.mp3",
+     "b": "c_b21e59e75c80.mp3",
+     "ta": "Sure thing. How? How about this? Hey, Priya, hope you're doing well. I need my stand mixer back by 6 p.m. tomorrow as I'm using it for the dessert. If you haven't had a chance to bring it over yet, let me know so I can stop by after hours.",
+     "tb": "Sure. Here's a simple version. Hi, Priya. Hope you're doing well. Just wanted to check in about the stand mixer. I really need it back by 6 p.m. tomorrow evening so I can finish preparing for Saturday. If there's any issue, let me know and we can arrange to pick it up later this week if needed."
+    },
+    {
+     "pid": "e8d04b013f",
+     "a": "c_22f711611926.mp3",
+     "b": "c_82bb8cd58d3c.mp3",
+     "ta": "Hey Praia, need the stand mixer back by 6pm today. Thinksense.",
+     "tb": "Hi Praia, need the stand mixer back by 6pm today. Thinksanks."
+    },
+    {
+     "pid": "7ce9c8000e",
+     "a": "c_43ee113efa97.mp3",
+     "b": "c_1bc540da213f.mp3",
+     "ta": "Sure, I'll help you write that message right now.",
+     "tb": "I see. Will do. I'll have that message ready for you to send now."
+    },
+    {
+     "pid": "451e2a3c82",
+     "a": "c_2e32548cfaab.mp3",
+     "b": "c_8235c591dc28.mp3",
+     "ta": "That's a smart move. Good luck.",
+     "tb": "but just be prepared for some potential drama. Good luck, men. Let me know how it goes."
+    },
+    {
+     "pid": "3cd60dc4ab",
+     "a": "c_61ac3e35d947.mp3",
+     "b": "c_fe058202e200.mp3",
+     "ta": "Absolutely, I'll write that up for you. All right, have you thought about any other food items you might need while you're there? Maybe some fresh produce or dairy products?",
+     "tb": "Sure, thanks. Just to confirm, you want me to send her a message, let her know you'll be by at 6 tomorrow evening and that you'll collect it after that."
+    }
+   ]
+  },
+  {
+   "id": "9fee4ed8",
+   "emotion": "happy",
+   "turn": 4,
+   "prev": "They close their inbox at 6 p.m., so I want to send the confirmation before I go to the museum this afternoon.",
+   "user": "Please keep the tone polite, include my full name, and mention that I will bring my phone for the boarding link.",
+   "uaudio": "u_9fee4ed8.mp3",
+   "cards": [
+    {
+     "pid": "8f3ab4cb66",
+     "a": "c_6bb632efd826.mp3",
+     "b": "c_f2734370b817.mp3",
+     "ta": "Right? Will do. Your cousin should get the message by then.",
+     "tb": "You're welcome. The message will be sent to the ferry office by 10.30pm so you have time to reach the museum."
+    },
+    {
+     "pid": "f0bf925c68",
+     "a": "c_1f516790642f.mp3",
+     "b": "c_1465c8d84a44.mp3",
+     "ta": "Of course, here's a polite message you can send. Dear Ferry Office, my name is your full name. I'd like to confirm the upgrade for my Thursday sailing. I'll bring my phone for the boarding link. Thank you. Your full name.",
+     "tb": "Great news about the upgrade. Here's a polite message with your details. Dear Ferry Office, My name is your full name, and I'd like to confirm the upgrade for my Thursday sailing. My ticket number is, insert ticket number. I'll bring my phone for the boarding link. Thank you so much for your help."
+    },
+    {
+     "pid": "e5da1d1044",
+     "a": "c_2f08149600e3.mp3",
+     "b": "c_0f3559cfbb8d.mp3",
+     "ta": "Sure, here's a pipe message. Hi, my name is your phone name. I just upgraded my Thursday sailing ticket. I'll be bringing my phone to access the boarding link. Please confirm receipt. Thank you.",
+     "tb": "Sure, here's a polite message you can use. Hello, my name is your phone name. I recently upgraded my ticket for the Thursday sailing from Porto. I'm planning to board and I'll bring my phone to receive the boarding link. Thank you."
+    },
+    {
+     "pid": "4fe5bae338",
+     "a": "c_509f4740c23d.mp3",
+     "b": "c_184b5660a791.mp3",
+     "ta": "Got it. I'll keep it polite and professional. Include your full name and mention you plan to bring your phone for boarding. Let's get that confirmation sent before your museum trip starts.",
+     "tb": "Absolutely. Keeping it polite is important. Your full name will help them process your request quickly, and bringing your phone means you'll be ready for the boarding link as soon as it arrives."
+    },
+    {
+     "pid": "ad70058bd1",
+     "a": "c_55efebd39d28.mp3",
+     "b": "c_0826bc646620.mp3",
+     "ta": "Of course. So can I get your full name and phone number now?",
+     "tb": "Of course. So your full name is"
+    },
+    {
+     "pid": "21275a0d78",
+     "a": "c_c1386059fd95.mp3",
+     "b": "c_e6a3d53143a6.mp3",
+     "ta": "Of course. I will. Thank you for your cooperation.",
+     "tb": "Hi, my name is and I would like to confirm my sailing on Thursday."
+    }
+   ]
+  },
+  {
+   "id": "5107d5ac",
+   "emotion": "angry",
+   "turn": 5,
+   "prev": "They were all due by five this afternoon, and I had already spent this morning fixing the original two sheets, so I need to rearrange my afternoon.",
+   "user": "Could you help me phrase a short message asking the lead to confirm who should own each report before the deadline?",
+   "uaudio": "u_5107d5ac.mp3",
+   "cards": [
+    {
+     "pid": "34b6371021",
+     "a": "c_45aeb089691e.mp3",
+     "b": "c_d9b79e9053ed.mp3",
+     "ta": "Yeah. How about this? Hi, I name. I'm finalizing the data check, but need confirmation on ownership for the sitional reports. Can we design on this by Thalve 12 PM? Gotcha. That keeps it clear and gives them time to respond. Let me know if you want to tweak it.",
+     "tb": "right? Sure, how about something like, hey team, just want to confirm the ownership of the six extra reports, let me know if they can be still aid."
+    },
+    {
+     "pid": "393e897b30",
+     "a": "c_0858ccf752b1.mp3",
+     "b": "c_cd81c1006217.mp3",
+     "ta": "Sure, here's a suggestion. Hi, Liat's name. Just wanted to double check who should own each of these six additional reports before our deadline today. Can we confirm ownership so I can prioritize accordingly?",
+     "tb": "Sure thing. How about something like this? High lead just wanted to confirm who should own each of the six additional reports before Monday's deadline. Thanks."
+    },
+    {
+     "pid": "e6e2193651",
+     "a": "c_1d69b753c0f7.mp3",
+     "b": "c_60a3a918f67b.mp3",
+     "ta": "Sure, here's a simple and clear message you could send. Hi lead, just wanted to confirm ownership for the reports on the shared list. Could you please please play who should own each report? Thanks.",
+     "tb": "Hi lad, could you clarify who should own each report? Thankgunks."
+    },
+    {
+     "pid": "19dc6acb2f",
+     "a": "c_f20b32051b65.mp3",
+     "b": "c_bd4e36f36f21.mp3",
+     "ta": "I can say something like, could the league confirm ownership of the extra reports before the deadline?",
+     "tb": "Sure, I can help with that. Let me write it down. Hi, lead. I'm working on the final check for the database migration and client rollout. Could you confirm who owns each of the two sheets before the deadline?"
+    },
+    {
+     "pid": "84480385e1",
+     "a": "c_f1a3fdf9bce0.mp3",
+     "b": "c_c6477ede216d.mp3",
+     "ta": "Well, sure, I can do that. But remember, you should have checked with the person in charge of the reports before you started.",
+     "tb": "Not cool, of course. I'll give you a hand with that."
+    },
+    {
+     "pid": "c78af0f1d9",
+     "a": "c_c4430dd4130c.mp3",
+     "b": "c_2a848ecb0a8e.mp3",
+     "ta": "That sounds incredibly frustrating. I understand you were not asked for these reports and they were added to your list without your input. Hi, leads name. I just noticed six additional reports were assigned to me on the shared list. Since these weren't part of our original discussion, could you please confirm ownership before the 5 PM deadline? I want to make sure I'm handling the right tasks. Thank you.",
+     "tb": "Sure. Here's a quick message. Hi, Leeds name. I noticed six reports were added to my list. Could you please confirm ownership so I can prioritize accordingly before the 5 p.m. deadline? Thanks."
+    }
+   ]
+  },
+  {
+   "id": "5d197616",
+   "emotion": "happy",
+   "turn": 4,
+   "prev": "The airline added a Friday evening service to my route that arrives before the last shuttle, so I could keep the small case with me and go straight to my aunt's.",
+   "user": "If I take that flight, I can put the camera bag in the overhead and avoid the checked baggage fee.",
+   "uaudio": "u_5d197616.mp3",
+   "cards": [
+    {
+     "pid": "b244c30b97",
+     "a": "c_9a31b0d65358.mp3",
+     "b": "c_6bb3ed3ad510.mp3",
+     "ta": "Great choice, smaller bag, no fee, and easier access. You'll have a smooth trip.",
+     "tb": "Great choice! You'll save on fees and keep your camera bag handy."
+    },
+    {
+     "pid": "e3f430c919",
+     "a": "c_a99e8a6bd805.mp3",
+     "b": "c_1e9244453e2e.mp3",
+     "ta": "That's a smart move. Avoiding checked bags on short flights is worth it. The flight will cost around $130. Want me to book it now?",
+     "tb": "Smart move. No need to worry about luggage limits or extra fees. Just enjoy the ride. Do you need help booking the flight?"
+    },
+    {
+     "pid": "c8dbc2e1dd",
+     "a": "c_778c711ee139.mp3",
+     "b": "c_6f759010b21f.mp3",
+     "ta": "But I heard that the flight might be faster. That's a good strategy. But you know what? I think I'll choose the flights.",
+     "tb": "If you're not in a rush, that's true, but you'll also need to take a taxi from the airport to your aunt's place, which could add some extra costs and time."
+    },
+    {
+     "pid": "7813b00b10",
+     "a": "c_cce074ea96a1.mp3",
+     "b": "c_eaf2084f77a1.mp3",
+     "ta": "that's correct, by taking the flight that allows you to carry your camera bag in the overhead compartment. You can avoid the checked baggage fee, just make sure the bag meets the size and weight restrictions set by the airline. This way, you can travel light and efficiently.",
+     "tb": "That's correct. Most airline mines allow you to bring one personal item, like a camera bag, in the overhead compartment. This can help you avoid checked baggage fees. Just make sure your camera bag fits the size restrictions set by the airline."
+    },
+    {
+     "pid": "0466770ce5",
+     "a": "c_01ccf0722a94.mp3",
+     "b": "c_a2c6aac2d44c.mp3",
+     "ta": "Perfect. The flight will save you time and money on baggage. Let me book it for you.",
+     "tb": "Mm-hmm. Exactly. So if the flight's price is under $15, that could be worth it."
+    },
+    {
+     "pid": "561cd36a03",
+     "a": "c_ad773601d25e.mp3",
+     "b": "c_35fc0c30f0d7.mp3",
+     "ta": "Perfect. That'll save you money and make it easy to carry everything.",
+     "tb": "Exactly. That makes sense, since you only have a small case. Just make sure you're under the airline's carry-on size limits, otherwise you'll still need to pay extra."
+    }
+   ]
+  }
+ ],
+ "cue": [
+  {
+   "cid": "aaec4deb80",
+   "emotion": "sad",
+   "r1": "q_7717e72cd434.mp3",
+   "r2": "q_4d7a84734c17.mp3"
+  },
+  {
+   "cid": "46c5b97948",
+   "emotion": "sad",
+   "r1": "q_11f46ad68599.mp3",
+   "r2": "q_f2b97fabec58.mp3"
+  },
+  {
+   "cid": "a818483868",
+   "emotion": "happy",
+   "r1": "q_ddd3c401a12b.mp3",
+   "r2": "q_65725c969e3c.mp3"
+  },
+  {
+   "cid": "bb0ffb78cf",
+   "emotion": "sad",
+   "r1": "q_8392864d079d.mp3",
+   "r2": "q_8c5e9862641c.mp3"
+  },
+  {
+   "cid": "a7c23190ed",
+   "emotion": "angry",
+   "r1": "q_10d1e30df4f0.mp3",
+   "r2": "q_f806216b3c7e.mp3"
+  },
+  {
+   "cid": "4d6f288e76",
+   "emotion": "happy",
+   "r1": "q_440211208906.mp3",
+   "r2": "q_2d501a858689.mp3"
+  },
+  {
+   "cid": "de0ee5ff9c",
+   "emotion": "angry",
+   "r1": "q_990367132487.mp3",
+   "r2": "q_93cab7dbbaea.mp3"
+  },
+  {
+   "cid": "5e4d56bfb6",
+   "emotion": "happy",
+   "r1": "q_9e50c75f9fd5.mp3",
+   "r2": "q_ac9741a2a80b.mp3"
+  },
+  {
+   "cid": "b35ce0d5d1",
+   "emotion": "angry",
+   "r1": "q_419e815ee221.mp3",
+   "r2": "q_82011cf1365c.mp3"
+  },
+  {
+   "cid": "3bd4298d90",
+   "emotion": "sad",
+   "r1": "q_cc447445f850.mp3",
+   "r2": "q_b0f515d072c9.mp3"
+  },
+  {
+   "cid": "c784a79d43",
+   "emotion": "sad",
+   "r1": "q_302fbabe833a.mp3",
+   "r2": "q_356ffc6fce3c.mp3"
+  },
+  {
+   "cid": "a645f83d62",
+   "emotion": "angry",
+   "r1": "q_b9edc3605b74.mp3",
+   "r2": "q_634d3f862646.mp3"
+  },
+  {
+   "cid": "460e4d2630",
+   "emotion": "happy",
+   "r1": "q_7cbcea9d3144.mp3",
+   "r2": "q_d8211cbc4950.mp3"
+  },
+  {
+   "cid": "4b133b7301",
+   "emotion": "happy",
+   "r1": "q_386a16097cdf.mp3",
+   "r2": "q_6fdfad0f3ae2.mp3"
+  },
+  {
+   "cid": "ee47260c99",
+   "emotion": "angry",
+   "r1": "q_ab568d8de56b.mp3",
+   "r2": "q_5e764822fe2b.mp3"
+  }
+ ]
+}
