@@ -104,7 +104,7 @@ pre.raw{background:var(--sunk);border-radius:8px;padding:10px;font-family:var(--
   const Q_VOICE = "Voice: Which response's voice fits this user better right now?";
   const Q_WORDS = "Words: Which response's words fit this user better right now?";
   const CODE_RE = /^[A-Za-z0-9][A-Za-z0-9_-]{2,39}$/;
-  let S = null, ENDPOINT = '', RID = null, TEST = false;
+  let S = null, ENDPOINT = '', RID = null, TEST = false, PENDING = false, AUTO = false;
   let state = null, step = 0, pageT0 = 0, serverOk = null;
   const AU = {}, loaded = {};
 
@@ -177,8 +177,22 @@ pre.raw{background:var(--sunk);border-radius:8px;padding:10px;font-family:var(--
   // Version (A/B order) comes from the personal code: R01, R03, ... -> 1; R02, R04, ... -> 2. #v1 / #v2 override (testing).
   function pickVersion(){
     if (location.hash === '#v1') return 1; if (location.hash === '#v2') return 2;
-    const m = /^R(\d+)-/i.exec(RID); if (m) return (+m[1] % 2) ? 1 : 2;
+    const m = /^(?:TEST-)?R(\d+)-/i.exec(RID); if (m) return (+m[1] % 2) ? 1 : 2;
     return (hash(RID) % 2) + 1;
+  }
+  function myLink(){ return location.origin + location.pathname + '?r=' + encodeURIComponent(RID); }
+  async function claim(){
+    let id = null, v = null;
+    if (ENDPOINT) for (let i = 0; i < 3 && !id; i++) {
+      try { const r = await fetch(ENDPOINT + '?assign=1'); const j = await r.json();
+        if (j && j.ok && CODE_RE.test(String(j.id)) && (j.version === 1 || j.version === 2)) { id = j.id; v = j.version; } } catch (e) {}
+      if (!id) await sleep(1000 * (i + 1));
+    }
+    if (!id) { id = 'L-' + randId(8); v = (hash(id) % 2) + 1; }
+    RID = id; PENDING = false; AUTO = true;
+    try { localStorage.setItem('pdb_auto_id', id); } catch (e) {}
+    state = newState(v); state.consent = true; state.via = 'shared';
+    try { history.replaceState(null, '', '?r=' + encodeURIComponent(id) + location.hash); } catch (e) {}
   }
   function setTop(){ const st = steps(), n = st.length - 1; $('top').hidden = step === 0; $('t-bar').value = step / n;
     const s = st[step]; const pi = s && s[0] === 'p' ? state.order.indexOf(+s.slice(1)) + 1 : 0;
@@ -208,10 +222,14 @@ pre.raw{background:var(--sunk);border-radius:8px;padding:10px;font-family:var(--
       ${state.test ? '<div class="warnbox">Test mode: you can move on without answering. This record is excluded from the analysis.</div>' : ''}
       ${!ENDPOINT ? '<div class="warnbox">The collection server is not configured, so your answers are kept in this browser only. At the end you can save a response file and send it to the organizer.</div>' : ''}
       <label class="chk"><input type="checkbox" id="consent" ${state.consent ? 'checked' : ''}> <span>I understand the task and agree to take part. My responses are stored under an anonymous rater code and used only for research analysis. I can stop at any time.</span></label>
-      <div class="nav"><span class="small mut">Rater code: ${esc(RID)}</span><button class="btn pri" id="start" ${state.consent ? '' : 'disabled'}>${resumed ? 'Continue' : 'Start'}</button></div>`;
+      <div class="nav"><span class="small mut">${PENDING ? '' : 'Rater code: ' + esc(RID)}</span><button class="btn pri" id="start" ${state.consent ? '' : 'disabled'}>${resumed ? 'Continue' : 'Start'}</button></div>
+      ${!PENDING && AUTO ? `<p class="small mut" style="margin-top:12px">To continue on another device, open <a href="${esc(myLink())}">${esc(myLink())}</a>. Not you? <a href="#" id="newp">Start as a new participant</a>.</p>` : ''}`;
     loadBundle('s_' + S.pages[state.order[0]].id).catch(() => {});
     $('consent').addEventListener('change', e => { state.consent = e.target.checked; $('start').disabled = !state.consent; });
-    $('start').addEventListener('click', () => { if (!state.consent) return; save(); go(Math.max(1, state.step)); });
+    $('start').addEventListener('click', async () => { if (!state.consent) return;
+      if (PENDING) { const b = $('start'); b.disabled = true; b.textContent = 'Starting…'; await claim(); }
+      save(); go(Math.max(1, state.step)); });
+    if ($('newp')) $('newp').addEventListener('click', e => { e.preventDefault(); try { localStorage.removeItem('pdb_auto_id'); } catch (x) {} location.href = location.pathname; });
   }
   function scale(name, val){
     return `<div class="scale" data-k="${name}">${OPTS.map(([v, l, t]) => `<button type="button" data-v="${v}" title="${t}" aria-label="${t}" aria-pressed="${val === v}">${l}</button>`).join('')}</div>`;
@@ -268,7 +286,7 @@ pre.raw{background:var(--sunk);border-radius:8px;padding:10px;font-family:var(--
       <div class="box"><p id="dmsg">${ENDPOINT ? 'Sending your responses…' : 'Your responses could not be sent automatically. Please save the response file below and send it to the organizer.'}</p>
       <div id="fallback" ${ENDPOINT ? 'hidden' : ''}><div style="display:flex;gap:8px;flex-wrap:wrap">${ENDPOINT ? '<button class="btn pri" id="retry">Try sending again</button>' : ''}<button class="btn" id="dl">Save response file</button></div>
       <p class="small mut" id="dlmsg" style="margin-top:8px"></p><pre class="raw" id="raw" hidden></pre></div></div>
-      <div class="nav"><button class="btn" id="back">Go back and edit</button><span></span></div>`;
+      <div class="nav"><button class="btn" id="back">Go back and edit</button><span class="small mut">Rater code: ${esc(RID)}</span></div>`;
     $('back').onclick = () => go(step - 1);
     const fileText = () => JSON.stringify({id: RID, state}, null, 1);
     $('dl').onclick = () => {
@@ -285,7 +303,7 @@ pre.raw{background:var(--sunk);border-radius:8px;padding:10px;font-family:var(--
     if (ENDPOINT) send();
   }
   function renderNoCode(){
-    $('app').innerHTML = `<h1>ParaDuplexBench User Study</h1><div class="warnbox">This link is missing your personal rater code. Please open the exact link you received from the organizer.</div>`;
+    $('app').innerHTML = `<h1>ParaDuplexBench User Study</h1><div class="warnbox">The rater code in this link is not valid. Please open the link you received from the organizer.</div>`;
   }
 
   // ---------- boot ----------
@@ -294,10 +312,13 @@ pre.raw{background:var(--sunk);border-radius:8px;padding:10px;font-family:var(--
     TEST = q.get('test') === '1';
     RID = (q.get('r') || '').trim();
     if (!RID && TEST) { RID = localStorage.getItem('pdb_test_id') || ('TEST-' + randId(6)); try { localStorage.setItem('pdb_test_id', RID); } catch (e) {} }
-    if (!CODE_RE.test(RID)) return renderNoCode();
-    if (TEST && !/^TEST-/.test(RID)) RID = 'TEST-' + RID;
+    if (!RID) { try { RID = localStorage.getItem('pdb_auto_id') || ''; } catch (e) {} AUTO = !!RID; }
+    if (RID && !CODE_RE.test(RID)) return renderNoCode();
+    if (RID && TEST && !/^TEST-/.test(RID)) RID = 'TEST-' + RID;
     const [study, cfg] = await Promise.all([fetch('data/study.json').then(r => r.json()), fetch('config.json', {cache: 'no-store'}).then(r => r.ok ? r.json() : {}).catch(() => ({}))]);
     S = study; ENDPOINT = (cfg && typeof cfg.endpoint === 'string' && /^https:\/\//.test(cfg.endpoint)) ? cfg.endpoint : '';
+    if (!RID) { PENDING = true; RID = 'pending'; state = newState(1); step = 0; setTop(); render(); return; }   // shared link: code is handed out on Start
+    if (AUTO && !new URLSearchParams(location.search).get('r')) { try { history.replaceState(null, '', '?r=' + encodeURIComponent(RID) + location.hash); } catch (e) {} }
     let local = null; try { local = JSON.parse(localStorage.getItem(lsKey()) || 'null'); } catch (e) {}
     const remote = await fetchServer();
     let existing = local;
